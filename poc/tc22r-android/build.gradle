@@ -1,0 +1,123 @@
+plugins { id 'com.android.application' version '9.1.0' }
+
+import com.android.build.api.variant.BuildConfigField
+
+def wifiHost = providers.gradleProperty('wifiHost').orNull
+def wifiCa = providers.gradleProperty('wifiCa').orNull
+def wifiPort = providers.gradleProperty('wifiPort').orElse('3443').get()
+if (!(wifiPort ==~ /[0-9]{1,5}/) || !(wifiPort.toInteger() in 1..65535) ||
+        (wifiPort != '3443' && wifiHost == null)) {
+    throw new GradleException('Cổng Wi-Fi không hợp lệ.')
+}
+def deviceAuth = providers.gradleProperty('tc22rDeviceAuth').orNull
+if ((wifiHost == null) != (wifiCa == null) ||
+        (wifiHost != null && !(wifiHost ==~ /(?:[0-9]{1,3}\.){3}[0-9]{1,3}/))) {
+    throw new GradleException('Bản Wi-Fi cần cả -PwifiHost=<IPv4> và -PwifiCa=<chứng chỉ CA PEM>')
+}
+if (deviceAuth != null && (deviceAuth != 'true' || wifiHost == null)) {
+    throw new GradleException('Xác thực TC22R trên bàn cần bản debug Wi-Fi và -Ptc22rDeviceAuth=true.')
+}
+def origin = wifiHost == null ? 'http://127.0.0.1:3037' : "https://${wifiHost}:${wifiPort}"
+def releaseOrigin = providers.gradleProperty('tc22rReleaseOrigin').orNull
+def releaseCode = providers.gradleProperty('tc22rReleaseVersionCode').orNull
+def releaseName = providers.gradleProperty('tc22rReleaseVersionName').orNull
+def qrPairing = providers.gradleProperty('tc22rPairing').orNull
+if (qrPairing != null && (qrPairing != 'true' || deviceAuth != null || (wifiHost == null && releaseOrigin == null))) {
+    throw new GradleException('Ghép QR cần địa chỉ HTTPS và một cấu hình xác thực riêng.')
+}
+if (releaseOrigin != null) {
+    def endpoint = URI.create(releaseOrigin)
+    if (endpoint.scheme != 'https' ||
+            !(endpoint.host ==~ /(?=.{1,253}$)(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+[A-Za-z](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?/) ||
+            endpoint.rawAuthority.endsWith(':') || endpoint.rawUserInfo != null || endpoint.rawPath ||
+            endpoint.rawQuery != null || endpoint.rawFragment != null ||
+            !(endpoint.port == -1 || endpoint.port in 1..65535)) {
+        throw new GradleException('Origin cài sẵn phải là địa chỉ HTTPS với tên DNS.')
+    }
+}
+if ([releaseOrigin, releaseCode, releaseName].any { it != null } &&
+        (!(releaseCode ==~ /[1-9][0-9]{0,8}/) ||
+        !(releaseName ==~ /[0-9]+\.[0-9]+\.[0-9]+(?:-[A-Za-z0-9.-]+)?/))) {
+    throw new GradleException('Cần cả versionCode và versionName cho TC22R release.')
+}
+
+android {
+    namespace 'vn.devone.htmart.tc22poc'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'vn.devone.htmart.tc22poc'
+        minSdk 34
+        targetSdk 34
+        versionCode 1
+        versionName '0.1'
+        buildConfigField 'String', 'BENCH_ORIGIN', "\"${origin}\""
+        buildConfigField 'boolean', 'TC22R_DEVICE_AUTH', deviceAuth == null ? 'false' : 'true'
+        buildConfigField 'boolean', 'TC22R_QR_PAIRING', qrPairing != null && wifiHost != null ? 'true' : 'false'
+        manifestPlaceholders.benchNetworkSecurity = wifiHost == null
+                ? '@xml/network_security' : '@xml/wifi_network_security'
+        manifestPlaceholders.scanExported = 'true'
+        manifestPlaceholders.scanLabel = 'HTMart TC22R PoC'
+    }
+    buildFeatures { buildConfig = true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+abstract class PrepareWifiBenchResources extends DefaultTask {
+    @Input abstract Property<String> getHost()
+    @InputFile abstract RegularFileProperty getPublicCa()
+    @OutputDirectory abstract DirectoryProperty getResources()
+
+    @TaskAction
+    void generate() {
+        def dir = resources.get().asFile
+        new File(dir, 'raw').mkdirs()
+        new File(dir, 'raw/wifi_bench_ca.pem').bytes = publicCa.get().asFile.bytes
+        new File(dir, 'xml').mkdirs()
+        new File(dir, 'xml/wifi_network_security.xml').text = """\
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false"/>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="false">${host.get()}</domain>
+        <trust-anchors><certificates src="@raw/wifi_bench_ca"/></trust-anchors>
+    </domain-config>
+</network-security-config>
+"""
+    }
+}
+androidComponents {
+    beforeVariants(selector().withBuildType('release')) { it.enable = releaseCode != null }
+    onVariants(selector().withBuildType('release')) { variant ->
+        variant.applicationId.set('vn.devone.htmart.tc22r')
+        variant.outputs.each { output ->
+            output.versionCode.set(releaseCode.toInteger())
+            output.versionName.set(releaseName)
+        }
+        variant.buildConfigFields.put('BENCH_ORIGIN', new BuildConfigField('String', "\"${releaseOrigin ?: ''}\"", null))
+        variant.buildConfigFields.put('TC22R_DEVICE_AUTH', new BuildConfigField('boolean', qrPairing == null ? 'true' : 'false', null))
+        variant.buildConfigFields.put('TC22R_QR_PAIRING', new BuildConfigField('boolean', qrPairing != null ? 'true' : 'false', null))
+        variant.manifestPlaceholders.putAll([
+            benchNetworkSecurity: '@xml/release_network_security', scanExported: 'false', scanLabel: 'HTMart TC22R'
+        ])
+    }
+    if (wifiHost != null) {
+        onVariants(selector().withBuildType('debug')) { variant ->
+            if (qrPairing != null) {
+                variant.applicationId.set('vn.devone.htmart.tc22qrtest')
+                variant.manifestPlaceholders.put('scanLabel', 'HTMart TC22R Thử QR')
+            }
+            def prepare = tasks.register('prepareWifiBenchResources', PrepareWifiBenchResources) {
+                host.set(wifiHost)
+                publicCa.set(file(wifiCa))
+                resources.set(layout.buildDirectory.dir('generated/wifiBench/res'))
+            }
+            variant.sources.res.addGeneratedSourceDirectory(prepare) { it.resources }
+        }
+    }
+}
+dependencies {
+    implementation files(providers.gradleProperty('zebraAar').get())
+    implementation 'androidx.core:core:1.13.1'
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
+}

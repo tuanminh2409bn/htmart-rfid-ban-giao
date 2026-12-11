@@ -1,0 +1,193 @@
+{
+  "date": "2026-11-27",
+  "printer": "ZT411R 203 dpi USB",
+  "barcode": "DEVONE-T3-01",
+  "expectedEpc": "4445564F4E452D54332D3031",
+  "zpl": "^XA\r\n^MD4\r\n^RS8,B12,,1,N\r\n^RFW,H,,,A^FD4445564F4E452D54332D3031^FS\r\n^FO131,45^A0N,26,16^FDDEVONE-T3-01^FS\r\n^FO131,82^BY2^BCN,75,N,N,N,N^FDDEVONE-T3-01^FS\r\n^PQ1\r\n^XZ\r\n",
+  "printerBefore": {
+    "errors": "0 00000000 00000000",
+    "warnings": "0 00000000 00000000",
+    "lengthDots": 177,
+    "queued": 0,
+    "valid": 12,
+    "void": 0,
+    "position": "B12",
+    "readPower": 19,
+    "writePower": 21,
+    "method": "thermal trans",
+    "speed": 2,
+    "darkness": 20,
+    "relativeDarkness": "0",
+    "rfidStatus": "RFID OK"
+  },
+  "printerAfter": {
+    "errors": "0 00000000 00000000",
+    "warnings": "0 00000000 00000000",
+    "lengthDots": 177,
+    "queued": 0,
+    "valid": 13,
+    "void": 0,
+    "position": "B12",
+    "readPower": 19,
+    "writePower": 21,
+    "method": "thermal trans",
+    "speed": 2,
+    "darkness": 20,
+    "relativeDarkness": "40",
+    "rfidStatus": ""
+  },
+  "finalPrinter": {
+    "errors": "0 00000000 00000000",
+    "warnings": "0 00000000 00000000",
+    "lengthDots": 177,
+    "queued": 0,
+    "valid": 13,
+    "void": 0,
+    "position": "B12",
+    "readPower": 19,
+    "writePower": 21,
+    "method": "thermal trans",
+    "speed": 2,
+    "darkness": 20,
+    "relativeDarkness": "0",
+    "rfidStatus": ""
+  },
+  "duplicateJournalRejected": true,
+  "darknessRestore": {
+    "before": "0",
+    "during": "40",
+    "restored": "0"
+  },
+  "barcodeRead": {
+    "trigger": "side-button",
+    "decoder": "CODE128",
+    "value": "DEVONE-T3-01"
+  },
+  "independentRead": {
+    "app": "123RFID Mobile",
+    "powerDbm": 10,
+    "epc": "4445564F4E452D54332D3031",
+    "unique": 1,
+    "totalReads": 203,
+    "rssi": -41,
+    "stopped": true,
+    "restoredAppPowerDbm": 30
+  },
+  "journalEvents": [
+    {
+      "path": "/scan-sessions/tc-6ff4aff7-cf12-4c4d-a6c2-f57664a43159/observations",
+      "body": {
+        "requestId": "0e12f490-1fc6-414d-a9b6-b347d639b4da",
+        "deviceId": "TC22R",
+        "runId": "rf24-1",
+        "observations": [
+          {
+            "runId": "rf24-1",
+            "epc": "4445564F4E452D54332D3031"
+          },
+          {
+            "runId": "rf24-1",
+            "epc": "E2801191A5040078FA171833"
+          }
+        ]
+      }
+    },
+    {
+      "path": "/receipts/pn-6ff4aff7-cf12-4c4d-a6c2-f57664a43159/scans",
+      "body": {
+        "requestId": "973496b7-8d6c-40a6-98f0-6140ec5c08ae",
+        "barcode": "DEVONE-T3-01"
+      }
+    },
+    {
+      "path": "/scan-sessions/tc-6ff4aff7-cf12-4c4d-a6c2-f57664a43159/observations",
+      "body": {
+        "requestId": "afb813c1-973b-4848-8c60-2033fa6e7481",
+        "deviceId": "TC22R",
+        "runId": "rf24-2",
+        "observations": [
+          {
+            "runId": "rf24-2",
+            "epc": "4445564F4E452D54332D3031"
+          },
+          {
+            "runId": "rf24-2",
+            "epc": "4445564F4E452D4C312D3032"
+          },
+          {
+            "runId": "rf24-2",
+            "epc": "4445564F4E452D4C312D3031"
+          }
+        ]
+      }
+    }
+  ],
+  "scan": {
+    "id": "tc-6ff4aff7-cf12-4c4d-a6c2-f57664a43159",
+    "deviceId": "TC22R",
+    "comparison": {
+      "soLuotDoc": 5,
+      "soEpcKhop": 1,
+      "soLuotLap": 1,
+      "thieu": [],
+      "ngoaiMau": [
+        "E2801191A5040078FA171833",
+        "4445564F4E452D4C312D3032",
+        "4445564F4E452D4C312D3031"
+      ]
+    },
+    "otherRunRecords": 0,
+    "runs": [
+      {
+        "runId": "rf24-1",
+        "otherRunRecords": 0,
+        "comparison": {
+          "soLuotDoc": 2,
+          "soEpcKhop": 1,
+          "soLuotLap": 0,
+          "thieu": [],
+          "ngoaiMau": [
+            "E2801191A5040078FA171833"
+          ]
+        }
+      },
+      {
+        "runId": "rf24-2",
+        "otherRunRecords": 0,
+        "comparison": {
+          "soLuotDoc": 3,
+          "soEpcKhop": 1,
+          "soLuotLap": 0,
+          "thieu": [],
+          "ngoaiMau": [
+            "4445564F4E452D4C312D3032",
+            "4445564F4E452D4C312D3031"
+          ]
+        }
+      }
+    ]
+  },
+  "receipt": {
+    "id": "pn-6ff4aff7-cf12-4c4d-a6c2-f57664a43159",
+    "warehouseId": "KHO-A",
+    "status": "draft",
+    "lines": [
+      {
+        "sku": "ZT411R-POC",
+        "expected": 1,
+        "scanned": 1,
+        "itemIds": [
+          "DEVONE-T3-01"
+        ],
+        "missingItems": []
+      }
+    ],
+    "scanSessionIds": [
+      "tc-6ff4aff7-cf12-4c4d-a6c2-f57664a43159"
+    ]
+  },
+  "stock": {
+    "balances": [],
+    "movements": []
+  }
+}

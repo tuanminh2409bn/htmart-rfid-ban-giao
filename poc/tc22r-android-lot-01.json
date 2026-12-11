@@ -1,0 +1,189 @@
+{
+  "bench": "2f973eb4-be00-4e99-a0b2-5f373a3b499d",
+  "receiptId": "pn-2f973eb4-be00-4e99-a0b2-5f373a3b499d",
+  "sessionId": "tc-2f973eb4-be00-4e99-a0b2-5f373a3b499d",
+  "device": "TC22R",
+  "android": 14,
+  "sdk": "2.0.5.292",
+  "barcode": {
+    "type": "CODE128",
+    "value": "DEVONE-L1-07",
+    "receiptCount": 1
+  },
+  "single": {
+    "epc": "4445564F4E452D4C312D3037",
+    "comparison": {
+      "soLuotDoc": 1,
+      "soEpcKhop": 1,
+      "soLuotLap": 0,
+      "thieu": [
+        "4445564F4E452D4C312D3031",
+        "4445564F4E452D4C312D3032",
+        "4445564F4E452D4C312D3033",
+        "4445564F4E452D4C312D3034",
+        "4445564F4E452D4C312D3035",
+        "4445564F4E452D4C312D3036",
+        "4445564F4E452D4C312D3038",
+        "4445564F4E452D4C312D3039",
+        "4445564F4E452D4C312D3130"
+      ],
+      "ngoaiMau": []
+    },
+    "receiptCount": 1
+  },
+  "offline": {
+    "receiptCount": 1,
+    "lotObservationsAtBackend": 0,
+    "envelopeSha256BeforeAndAfterAppRestart": "cf72f973ca790ef421b9990bb156aa897609d3abaf5dfe28623a26f87c2ec365",
+    "queuedEnvelope": {
+      "path": "/scan-sessions/tc-2f973eb4-be00-4e99-a0b2-5f373a3b499d/observations",
+      "body": {
+        "requestId": "370901ec-d26f-432a-bbbd-bebcf58d367b",
+        "deviceId": "TC22R",
+        "runId": "lot",
+        "observations": [
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3037"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3032"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3033"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3031"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3034"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3035"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3038"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3039"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3130"
+          },
+          {
+            "runId": "lot",
+            "epc": "4445564F4E452D4C312D3036"
+          },
+          {
+            "runId": "lot",
+            "epc": "E2801191A5040078FA174453"
+          },
+          {
+            "runId": "lot",
+            "epc": "E2801191A5040078FA1718E3"
+          }
+        ]
+      }
+    }
+  },
+  "retry": [
+    {
+      "at": "2026-11-26T07:07:56.150Z",
+      "requestId": "370901ec-d26f-432a-bbbd-bebcf58d367b",
+      "sha256": "5672782ed270f1588b5e7911246fafc8d28e01338ff578689fd971f0f00b3762",
+      "status": 200,
+      "dropped": true
+    },
+    {
+      "at": "2026-11-26T07:07:59.210Z",
+      "requestId": "370901ec-d26f-432a-bbbd-bebcf58d367b",
+      "sha256": "5672782ed270f1588b5e7911246fafc8d28e01338ff578689fd971f0f00b3762",
+      "status": 200,
+      "dropped": false
+    }
+  ],
+  "lot": {
+    "comparison": {
+      "soLuotDoc": 12,
+      "soEpcKhop": 10,
+      "soLuotLap": 0,
+      "thieu": [],
+      "ngoaiMau": [
+        "E2801191A5040078FA174453",
+        "E2801191A5040078FA1718E3"
+      ]
+    },
+    "receiptCount": 10
+  },
+  "stockBefore": {
+    "balances": [],
+    "movements": []
+  },
+  "posting": {
+    "requestId": "post-2f973eb4-be00-4e99-a0b2-5f373a3b499d",
+    "statuses": [
+      "posted",
+      "posted"
+    ]
+  },
+  "stockAfter": {
+    "balances": [
+      {
+        "sku": "LOT-01",
+        "quantity": 10
+      }
+    ],
+    "movements": [
+      {
+        "receiptId": "pn-2f973eb4-be00-4e99-a0b2-5f373a3b499d",
+        "sku": "LOT-01",
+        "quantity": 10
+      }
+    ]
+  },
+  "deviceLog": [
+    "11-26 14:04:39.568  9812  9846 I HTMartScan: PROBE_OK",
+    "11-26 14:05:05.620  9812  9846 I HTMartScan: BARCODE LABEL-TYPE-CODE128 DEVONE-L1-07",
+    "11-26 14:05:29.962  9812  9846 I HTMartScan: RFID single [4445564F4E452D4C312D3037]",
+    "11-26 14:06:47.869  9812  9846 I HTMartScan: RFID lot [4445564F4E452D4C312D3037, 4445564F4E452D4C312D3032, 4445564F4E452D4C312D3033, 4445564F4E452D4C312D3031, 4445564F4E452D4C312D3034, 4445564F4E452D4C312D3035, 4445564F4E452D4C312D3038, 4445564F4E452D4C312D3039, 4445564F4E452D4C312D3130, 4445564F4E452D4C312D3036, E2801191A5040078FA174453, E2801191A5040078FA1718E3]",
+    "11-26 14:06:48.846  9812  9840 W HTMartScan: PENDING 370901ec-d26f-432a-bbbd-bebcf58d367b.json java.net.ConnectException: Failed to connect to /127.0.0.1:3037",
+    "11-26 14:07:25.719 11332 11358 W HTMartScan: PENDING 370901ec-d26f-432a-bbbd-bebcf58d367b.json java.net.ConnectException: Failed to connect to /127.0.0.1:3037",
+    "11-26 14:07:59.116 11332 11358 W HTMartScan: PENDING 370901ec-d26f-432a-bbbd-bebcf58d367b.json java.io.IOException: unexpected end of stream on com.android.okhttp.Address@fe4cd2f4",
+    "11-26 14:08:02.174 11332 11358 I HTMartScan: ACK 370901ec-d26f-432a-bbbd-bebcf58d367b.json"
+  ],
+  "finalApkCheck": {
+    "bench": "dae180d0-9bce-414e-ac01-ee154ca062e7",
+    "apkSha256": "7b648bebd169358fd4e0e8808bfc62044636de15f7b7c9d09e86d5757f8e8bdd",
+    "barcodeAfterLot": "DEVONE-L1-10",
+    "comparison": {
+      "soLuotDoc": 13,
+      "soEpcKhop": 10,
+      "soLuotLap": 0,
+      "thieu": [],
+      "ngoaiMau": [
+        "E2801191A5040078FA174453",
+        "E2801191A5040078FA1718E3",
+        "E2801191A5040078FA171843"
+      ]
+    },
+    "receiptCount": 10,
+    "deviceLog": [
+      "11-26 14:13:03.945 14897 14897 I HTMartScan: DW BARCODE SUCCESS",
+      "11-26 14:13:03.945 14897 14897 I HTMartScan: DW KEYSTROKE SUCCESS",
+      "11-26 14:13:03.946 14897 14897 I HTMartScan: DW INTENT SUCCESS",
+      "11-26 14:13:03.946 14897 14897 I HTMartScan: DW APP_LIST SUCCESS",
+      "11-26 14:13:38.241 14897 15282 I HTMartScan: RFID lot [4445564F4E452D4C312D3037, 4445564F4E452D4C312D3032, 4445564F4E452D4C312D3034, 4445564F4E452D4C312D3038, 4445564F4E452D4C312D3031, 4445564F4E452D4C312D3033, 4445564F4E452D4C312D3130, 4445564F4E452D4C312D3039, 4445564F4E452D4C312D3036, 4445564F4E452D4C312D3035, E2801191A5040078FA174453, E2801191A5040078FA1718E3, E2801191A5040078FA171843]",
+      "11-26 14:13:40.685 14897 14925 I HTMartScan: ACK f89989b7-3be3-4bd7-8dc6-b1c03ae6caf6.json",
+      "11-26 14:13:51.368 14897 15282 I HTMartScan: BARCODE LABEL-TYPE-CODE128 DEVONE-L1-10",
+      "11-26 14:13:52.726 14897 14925 I HTMartScan: ACK 73316e33-24f6-4e8b-854a-b413246f10cf.json"
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Header & Navigation -->
+    <string name="app_header_title">HTMart RFID</string>
+    <string name="brand_icon_desc">Biểu tượng HTMart RFID</string>
+    <string name="step_nav_device">Công việc</string>
+    <string name="step_nav_receipt">Phiếu kho</string>
+    <string name="step_nav_inventory">Kiểm kê</string>
+    <string name="preview_button_label">Mẫu</string>
+    <string name="preview_button_desc">Chọn dữ liệu xem trước mẫu cho bản debug</string>
+    <string name="preview_banner_title">Đang xem dữ liệu mẫu (debug)</string>
+    <string name="preview_banner_action">Về dữ liệu thật</string>
+    <string name="inv_preview_switch_label">Đổi ca</string>
+    <string name="inv_preview_switch_desc">Chọn ca xem trước khác cho màn Kiểm kê RFID</string>
+    <string name="device_code_unset">Máy cầm tay</string>
+
+    <!-- Step A: Device Registration -->
+    <string name="device_step_title">Công việc trong kho</string>
+    <string name="device_step_desc">Chọn phiếu nhập, phiên kiểm kê hoặc kiểm tra tem vừa in.</string>
+    <string name="device_status_card_title">Kết nối với kho</string>
+    <string name="device_code_label">Tên hoặc mã máy</string>
+    <string name="device_code_hint">Ví dụ: MAY-KHO-01</string>
+    <string name="device_slot_label">Mã khóa thiết bị</string>
+    <string name="device_slot_hint">Mã do quản trị viên cấp</string>
+    <string name="device_slot_format_hint">Tối đa 32 ký tự gồm chữ không dấu, số, gạch dưới (_) hoặc gạch ngang (-).</string>
+    <string name="device_active_identity_title">Danh tính đang hoạt động</string>
+    <string name="device_active_identity_none">Chưa lưu danh tính kích hoạt trên máy.</string>
+
+    <string name="device_step1_title">1. Tạo tệp đăng ký</string>
+    <string name="device_step1_desc">Dùng mã khóa do quản trị viên cung cấp. Tạo tệp đăng ký rồi gửi tệp cho quản trị viên.</string>
+    <string name="device_btn_register">Tạo tệp đăng ký</string>
+    <string name="device_btn_save_der">Lưu tệp đăng ký</string>
+    <string name="device_der_ready_hint">Gửi tệp này cho quản trị viên để được cấp tệp kích hoạt.</string>
+
+    <string name="device_step2_title">2. Kích hoạt thiết bị</string>
+    <string name="device_step2_desc">Chọn tệp kích hoạt do quản trị viên cấp cho máy này.</string>
+    <string name="device_btn_pick_pem">Chọn tệp kích hoạt</string>
+    <string name="device_btn_activate">Kích hoạt thiết bị</string>
+    <string name="device_pem_none">Chưa chọn tệp.</string>
+    <string name="device_policy_note">Liên hệ quản trị viên khi cần đổi hoặc thu hồi quyền của máy.</string>
+
+    <string name="device_btn_check">Kiểm tra kết nối</string>
+    <string name="device_btn_continue_receipt">Mở phiếu nhập</string>
+
+    <!-- Step B: Select Receipt -->
+    <string name="receipt_step_title">Mở phiếu kho</string>
+    <string name="receipt_step_desc">Quét QR mở phiếu từ web hoặc nhập mã trên phiếu.</string>
+    <string name="receipt_work_qr">Quét QR mở phiếu</string>
+    <string name="receipt_input_label">Mã phiếu nhập</string>
+    <string name="receipt_input_hint">Ví dụ: PN-001</string>
+    <string name="receipt_format_hint">Giữ nguyên chữ hoa, chữ thường và các số 0 ở đầu mã.</string>
+    <string name="receipt_btn_open">Bắt đầu quét</string>
+    <string name="receipt_recent_title">Phiếu gần đây</string>
+    <string name="receipt_policy_note">Duyệt và chốt phiếu trên web sau khi quét xong.</string>
+
+    <!-- Step C: Scan & Queue -->
+    <string name="scan_receipt_label">Phiếu kho đang quét</string>
+    <string name="scan_btn_change_receipt">Đổi phiếu</string>
+    <string name="scan_btn_reconfigure">Thử kết nối lại</string>
+    <string name="scan_btn_refresh_queue">Cập nhật lượt quét</string>
+    <string name="scan_kpi_confirmed_label">Đã ghi nhận</string>
+    <string name="fmt_confirmed_sku">Đã xác nhận · %1$s</string>
+    <string name="operator_wifi_connected">Đã nối Wi‑Fi</string>
+    <string name="operator_wifi_disconnected">Chưa nối Wi‑Fi</string>
+    <string name="scan_kpi_pending_label">Chờ gửi</string>
+    <string name="scan_kpi_rejected_label">Bị từ chối</string>
+    <string name="scan_no_confirmed_yet">Chưa ghi nhận</string>
+
+    <!-- Formatted runtime UI strings -->
+    <string name="fmt_preview_banner">Dữ liệu xem trước (debug): %1$s</string>
+    <string name="fmt_device_endpoint">Máy chủ: %1$s · %2$s</string>
+    <string name="fmt_device_endpoint_preview">Origin: https://tc22r.example.invalid (mẫu xem trước)</string>
+    <string name="device_pair_reader">Ghép thiết bị</string>
+    <string name="fmt_active_slot_unchecked">Khe %1$s (chưa kiểm tra lại trong phiên này)</string>
+    <string name="fmt_der_summary">Khe %1$s · %2$s B · Mức bảo mật: %3$s</string>
+    <string name="fmt_der_fingerprint">SHA-256 DER: %1$s</string>
+    <string name="fmt_pem_selected">Tệp đã chọn: %1$s (%2$s B)</string>
+    <string name="fmt_length_counter">%1$d/%2$d</string>
+    <string name="fmt_confirmed_ratio">%1$d/%2$d</string>
+    <string name="fmt_turn_meta">%1$s</string>
+    <string name="fmt_turn_time">%1$s</string>
+    <string name="err_invalid_slot">Mã khe khóa không hợp lệ. Chỉ dùng 1–32 ký tự gồm chữ không dấu, số, gạch dưới (_) hoặc gạch ngang (-), không khoảng trắng.</string>
+    <string name="err_empty_receipt">Nhập mã phiếu để bắt đầu quét.</string>
+    <string name="err_invalid_receipt">Mã phiếu không hợp lệ. Chỉ dùng chữ Latin không dấu, số, gạch dưới (_) hoặc gạch ngang (-), không khoảng trắng, tối đa 64 ký tự.</string>
+    <string name="err_receipt_too_long">Mã phiếu dài quá 64 ký tự. Kiểm tra lại mã đầy đủ được giao.</string>
+    <string name="scan_scanner_configuring">Đang chuẩn bị đầu quét…</string>
+    <string name="scan_scanner_ready">Đầu quét sẵn sàng</string>
+    <string name="scan_scanner_failed">Chưa mở được đầu quét</string>
+    <string name="scan_status_idle_title">Sẵn sàng quét</string>
+    <string name="scan_status_idle_desc">Cò dưới quét mã vạch. Cò trên đọc RFID. Chạm Quét mã vạch để bật chế độ liên tục.</string>
+    <string name="scan_turns_title">Lượt quét gần đây của phiếu này</string>
+    <string name="scan_turns_empty">Các lượt quét mới của phiếu sẽ xuất hiện ở đây.</string>
+    <string name="scan_btn_start_barcode">Quét mã vạch</string>
+    <string name="scan_btn_stop_barcode">Dừng quét mã vạch</string>
+    <string name="scan_barcode_active">Đang quét liên tục</string>
+    <string name="scan_barcode_active_desc">Đưa lần lượt từng mã vạch vào vùng đọc. Mỗi mã chỉ được ghi một lần trong đợt này.</string>
+    <string name="scan_barcode_start_failed">Chưa bật được quét liên tục</string>
+    <string name="scan_barcode_retry">Thử bấm lại Quét mã vạch hoặc dùng cò dưới.</string>
+    <string name="scan_rfid_connecting">Đang kết nối hai cò của TC22R…</string>
+    <string name="scan_rfid_unavailable">Chưa đọc được RFID. Mở lại màn quét để kết nối đầu đọc.</string>
+    <string name="scan_rfid_empty">RFID chưa thấy tem. Đưa tem đến gần máy rồi bóp cò trên.</string>
+    <string name="scan_rfid_result">RFID đọc được %1$d tem · EPC %2$s. Xem kết quả ghi nhận bên dưới.</string>
+    <string name="scan_queue_note">Máy tự gửi lượt đã lưu khi có mạng. Mỗi lượt vẫn thuộc phiếu đã quét.</string>
+    <string name="scan_empty_receipt_title">Chưa chọn phiếu kho</string>
+    <string name="scan_empty_receipt_desc">Mở một phiếu trước khi quét hàng.</string>
+    <string name="scan_btn_go_select_receipt">Chọn phiếu kho</string>
+    <string name="print_readback_open">Đọc lại tem in</string>
+    <string name="print_readback_job">Mã lệnh in</string>
+    <string name="print_readback_help">Nhập mã lệnh ở trang In tem RFID trên web. Đặt riêng một tem trước đầu đọc.</string>
+    <string name="print_readback_prepare">Chuẩn bị quét</string>
+    <string name="print_readback_invalid_job">Nhập mã lệnh in trên web (tối đa 64 ký tự).</string>
+    <string name="print_readback_stop">Dừng chờ đọc tem</string>
+    <string name="print_readback_preparing">Đang kiểm tra hàng đợi và đầu quét…</string>
+    <string name="print_readback_armed">Bóp cò dưới để quét mã vạch. Giữ tem gần máy đến khi đọc xong EPC.</string>
+    <string name="print_readback_reading">Đã đọc Code 128. Đang đọc EPC…</string>
+    <string name="print_readback_pending">Đã lưu lượt đọc. Khi có mạng, máy sẽ gửi kết quả. Xem trạng thái lệnh in trên web.</string>
+    <string name="print_readback_ended">Đã dừng chờ đọc. Bấm Đọc lại tem in để thử lại.</string>
+    <string name="print_readback_busy">Đầu quét đang bận. Thử lại sau khi lượt trước hoàn tất.</string>
+    <string name="print_readback_scanner_error">Đầu quét chưa sẵn sàng. Bấm Đọc lại tem in để thử lại.</string>
+    <string name="print_readback_invalid_barcode">Đầu quét chưa đọc được Code 128 đúng định dạng tem. Kiểm tra mã vạch và thử lại.</string>
+    <string name="print_readback_no_epc">Chưa đọc được EPC. Đưa máy gần tem hơn rồi thử lại.</string>
+    <string name="print_readback_multiple_epcs">Đọc thấy nhiều EPC. Tách riêng tem cần đọc rồi thử lại.</string>
+    <string name="print_readback_invalid_epc">EPC vừa đọc sai định dạng tem. Kiểm tra tem và thử lại.</string>
+    <string name="print_readback_read_error">Đầu đọc RFID báo lỗi. Kiểm tra đầu đọc rồi thử lại.</string>
+    <string name="print_readback_queue_error">Chưa lưu được lượt đọc. Hãy thử lại với chính tem này.</string>
+    <string name="print_readback_feedback">%1$s\n%2$s</string>
+    <string name="print_readback_assigned">Đã gán\nCode 128 %1$s\nEPC %2$s</string>
+    <string name="print_readback_needs_check">Kiểm tra kết quả trên trang In tem RFID trước khi dùng tem.</string>
+    <string name="print_readback_forbidden">Máy chưa có quyền đọc lệnh in này. Kiểm tra mã lệnh và kho với quản lý.</string>
+    <string name="print_readback_refused">Lượt đọc bị từ chối. Kiểm tra lệnh in trên web.</string>
+    <string name="device_settings_open">Thiết lập thiết bị</string>
+    <string name="device_settings_close">Thu gọn thiết lập</string>
+    <string name="device_btn_open_inventory">Kiểm kê</string>
+    <string name="device_btn_open_inventory_desc">Mở màn kiểm kê RFID cho kho đã ghép</string>
+
+    <!-- Inventory Count (Kiểm kê RFID) -->
+    <string name="inv_screen_title">Kiểm kê RFID</string>
+    <string name="inv_nav_back_work_desc">Quay về màn Công việc</string>
+    <string name="inv_unpaired_subtitle">Cần ghép máy với kho trước khi mở phiên kiểm kê.</string>
+    <string name="inv_unpaired_title">Thiết bị chưa được ghép kho</string>
+    <string name="inv_unpaired_desc">Mở luồng Ghép thiết bị để quét mã QR do quản trị tạo trên màn Thiết bị của web. Kho kiểm kê sẽ tự lấy theo danh tính đã ghép.</string>
+    <string name="inv_btn_go_pair_desc">Mở luồng ghép thiết bị bằng mã QR</string>
+
+    <string name="inv_open_title">Mở phiên kiểm kê</string>
+    <string name="inv_open_desc">Lấy mã phiên từ quản lý trên web để bắt đầu.</string>
+    <string name="inv_paired_warehouse_label">Kho đã ghép (chỉ đọc)</string>
+    <string name="inv_fmt_device_meta">Thiết bị: %1$s</string>
+    <string name="inv_count_id_label">Mã phiên kiểm kê</string>
+    <string name="inv_count_id_hint">Ví dụ: KK-TRUNG</string>
+    <string name="inv_count_id_format_hint">1–64 ký tự gồm chữ cái không dấu, số, gạch ngang (-) hoặc gạch dưới (_). Giữ nguyên hoa/thường và số 0 đầu.</string>
+    <string name="inv_btn_open_session">Mở phiên</string>
+    <string name="inv_btn_opening_session">Đang mở phiên…</string>
+    <string name="inv_btn_retry">Thử lại</string>
+    <string name="inv_policy_note">Duyệt, chốt và điều chỉnh tồn kho thực hiện trên web sau khi quét xong.</string>
+
+    <string name="inv_err_empty_count_id">Nhập mã phiên kiểm kê để tiếp tục.</string>
+    <string name="inv_err_invalid_count_id">Mã phiên chỉ gồm 1–64 ký tự chữ không dấu, số, gạch ngang (-) hoặc gạch dưới (_), không khoảng trắng.</string>
+    <string name="inv_err_too_long_count_id">Mã phiên dài quá 64 ký tự. Kiểm tra lại mã quản lý cung cấp.</string>
+
+    <string name="inv_err_not_found_title">Không tìm thấy phiên kiểm kê</string>
+    <string name="inv_err_not_found_desc">Kiểm tra lại mã phiên trên web, sửa lại mã rồi bấm Mở phiên.</string>
+    <string name="inv_err_forbidden_title">Phiên ngoài phạm vi kho</string>
+    <string name="inv_err_forbidden_desc">Thiết bị không có quyền đọc phiên của kho này. Kiểm tra lại mã phiên hoặc kho đã ghép với quản lý.</string>
+    <string name="inv_err_offline_open_title">Chưa kết nối tới máy chủ</string>
+    <string name="inv_err_offline_open_desc">Hãy kết nối Wi‑Fi để mở và xác nhận phiên kiểm kê trước khi quét.</string>
+    <string name="inv_err_server_title">Chưa tải được phiên kiểm kê</string>
+    <string name="inv_err_server_desc">Máy chủ chưa phản hồi ổn định. Giữ nguyên mã đã nhập và bấm Thử lại.</string>
+    <string name="inv_err_pairing_expired_title">Phiên ghép hết hiệu lực</string>
+    <string name="inv_err_pairing_expired_form_desc">Phiên ghép thiết bị không còn hiệu lực. Hãy ghép lại thiết bị bằng mã QR mới trên web.</string>
+    <string name="inv_err_pairing_expired_active_desc">Phiên ghép thiết bị không còn hiệu lực. Các lượt đã lưu vẫn được giữ trên máy. Hãy ghép lại thiết bị rồi tải lại kết quả.</string>
+    <string name="inv_err_license_expired_title">Key sử dụng đã hết hạn</string>
+    <string name="inv_err_license_expired_form_desc">Key sử dụng của kho đã hết hạn. Liên hệ quản trị gia hạn rồi thử lại.</string>
+    <string name="inv_err_license_expired_active_desc">Key sử dụng của kho đã hết hạn. Các lượt đã lưu vẫn được giữ trên máy. Liên hệ quản trị gia hạn rồi tải lại kết quả.</string>
+    <string name="inv_err_permission_generic_title">Chưa đủ quyền truy cập</string>
+    <string name="inv_err_permission_generic_form_desc">Không thể xác thực quyền của thiết bị với phiên này. Kiểm tra quyền kho, trạng thái ghép hoặc Key với quản lý rồi thử lại.</string>
+    <string name="inv_err_permission_generic_active_desc">Không thể xác thực quyền của thiết bị. Các lượt đã lưu vẫn được giữ trên máy. Kiểm tra quyền kho, trạng thái ghép hoặc Key với quản lý rồi thử lại.</string>
+
+    <string name="inv_fmt_session_warehouse">Kho: %1$s</string>
+    <string name="inv_status_open">Đang mở</string>
+    <string name="inv_status_posted">Đã chốt · Chỉ đọc</string>
+    <string name="inv_fmt_synced_at">Cập nhật %1$s</string>
+    <string name="inv_synced_cached_note">Kết quả gần nhất</string>
+    <string name="inv_metric_expected">Theo sổ</string>
+    <string name="inv_metric_observed">Đã xác nhận</string>
+    <string name="inv_metric_matched">Khớp</string>
+    <string name="inv_metric_missing_open">Chưa thấy</string>
+    <string name="inv_metric_missing_posted">Thiếu</string>
+    <string name="inv_metric_extra">Thừa</string>
+    <string name="inv_metric_unknown">Mã lạ</string>
+    <string name="inv_fmt_unknown_breakdown">Chi tiết mã lạ: EPC %1$d · Mã vạch %2$d</string>
+    <string name="inv_zero_expected_note">Sổ hiện bằng 0. Vẫn có thể quét để ghi nhận các tem phát hiện trong kho.</string>
+
+    <string name="inv_queue_section_title">Hàng đợi trên máy</string>
+    <string name="inv_queue_unit_note">Theo lô (không phải số tem)</string>
+    <string name="inv_queue_pending_label">Lô chờ gửi</string>
+    <string name="inv_queue_rejected_label">Lô bị từ chối</string>
+    <string name="inv_fmt_batch_count">%1$d lô</string>
+
+    <string name="inv_btn_scan_rfid">Quét RFID</string>
+    <string name="inv_btn_scan_rfid_desc">Thực hiện một lượt đọc tem RFID cho phiên kiểm kê hiện tại</string>
+    <string name="inv_btn_scanning_rfid">Đang đọc tem…</string>
+    <string name="inv_btn_reload">Tải lại kết quả</string>
+    <string name="inv_btn_reloading">Đang tải lại…</string>
+    <string name="inv_btn_switch_session">Đổi phiên</string>
+
+    <string name="inv_fb_scanning_title">Đang đọc tem…</string>
+    <string name="inv_fb_scanning_desc">Giữ TC22R gần hàng cần kiểm kê cho đến khi hoàn tất lượt đọc.</string>
+    <string name="inv_fb_saved_online_title">Đã lưu lượt quét</string>
+    <string name="inv_fb_saved_online_desc">Đã lưu trên máy (%1$d EPC). Đang chờ số xác nhận từ máy chủ.</string>
+    <string name="inv_fb_saved_offline_title">Đã lưu lượt quét</string>
+    <string name="inv_fb_saved_offline_desc">Đã lưu trên máy (%1$d EPC) vào hàng đợi chờ gửi. Số «Đã xác nhận» giữ nguyên cho tới khi có mạng và đồng bộ từ máy chủ.</string>
+    <string name="inv_fb_empty_title">Chưa thấy tem nào</string>
+    <string name="inv_fb_empty_desc">Chưa thấy tem nào. Đưa máy gần hàng rồi quét lại.</string>
+    <string name="inv_fb_busy_title">Đầu đọc đang bận</string>
+    <string name="inv_fb_busy_desc">Chờ lượt đọc hiện tại hoàn tất hoặc dừng đợt quét khác rồi bấm Quét RFID lại.</string>
+    <string name="inv_fb_scan_error_title">Chưa đọc được tem RFID</string>
+    <string name="inv_fb_scan_error_desc">Kiểm tra đầu đọc TC22R rồi bấm Quét RFID lại. Kết quả đã xác nhận vẫn được giữ nguyên.</string>
+    <string name="inv_fb_synced_title">Đã cập nhật kết quả từ máy chủ</string>
+    <string name="inv_fb_offline_cached_title">Chưa kết nối tới máy chủ</string>
+    <string name="inv_fb_offline_cached_desc">Đang hiển thị kết quả xác nhận gần nhất. Các lượt quét mới sẽ lưu vào lô chờ gửi trên máy và tự gửi bù khi có mạng.</string>
+    <string name="inv_fb_offline_readonly_desc">Đang hiển thị kết quả xác nhận gần nhất. Phiên đã chốt và chỉ đọc.</string>
+    <string name="inv_fb_posted_title">Phiên đã chốt</string>
+    <string name="inv_fb_posted_desc">Kết quả ở chế độ chỉ đọc. Bấm Đổi phiên để chuyển sang phiên khác. Việc duyệt, chốt và điều chỉnh tồn thực hiện trên web.</string>
+    <string name="inv_fb_posted_rejected_title">Phiên đã chốt · Có lô bị từ chối</string>
+    <string name="inv_fb_posted_rejected_desc">Có %1$d lô chưa được ghi nhận vào kết quả. Bấm Đổi phiên để tiếp tục kiểm kê.</string>
+    <string name="inv_fb_rejected_open_title">Có lô bị máy chủ từ chối</string>
+    <string name="inv_fb_rejected_open_desc">Có %1$d lô chưa được ghi nhận vào kết quả. Báo quản lý kho để kiểm tra.</string>
+    <string name="inv_fb_server_error_active_title">Chưa tải lại được kết quả</string>
+    <string name="inv_fb_server_error_active_desc">Đang giữ kết quả xác nhận gần nhất trên màn hình. Bấm Tải lại kết quả để thử lại.</string>
+    <string name="inv_fb_stale_ignored_note">Đã mở phiên %1$s (phản hồi đến muộn từ phiên cũ đã được bỏ qua).</string>
+</resources>

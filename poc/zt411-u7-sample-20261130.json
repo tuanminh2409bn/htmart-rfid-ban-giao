@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-30",
+  "scope": "Kiểm tra nội bộ hai tem mẫu RFID Code 128 với vật tư giới hạn",
+  "priorDiagnostics": "zt411-u7-03-void-diagnostic-20261130.json",
+  "protocol": {
+    "newLabelsUsed": 2,
+    "printer": "ZT411R 203 dpi USB",
+    "scanner": "TC22R",
+    "oneJobAtATime": true,
+    "waitForPrinterConfirmationBeforeRemoving": true
+  },
+  "printerBefore": {
+    "errors": "0 00000000 00000000",
+    "warnings": "0 00000000 00000000",
+    "lengthDots": 177,
+    "queued": 0,
+    "bufferFull": false,
+    "partialFormat": false,
+    "valid": 21,
+    "void": 4,
+    "position": "B12",
+    "readPower": 19,
+    "writePower": 21,
+    "method": "thermal trans",
+    "speed": 2,
+    "darkness": 20,
+    "relativeDarkness": "0",
+    "rfidStatus": ""
+  },
+  "printerAfterRestartAndReplay": {
+    "errors": "0 00000000 00000000",
+    "warnings": "0 00000000 00000000",
+    "lengthDots": 177,
+    "queued": 0,
+    "bufferFull": false,
+    "partialFormat": false,
+    "valid": 22,
+    "void": 5,
+    "position": "B12",
+    "readPower": 19,
+    "writePower": 21,
+    "method": "thermal trans",
+    "speed": 2,
+    "darkness": 20,
+    "relativeDarkness": "0",
+    "rfidStatus": ""
+  },
+  "labels": [
+    {
+      "job": {
+        "id": "job-u7-04",
+        "itemId": "ITEM-U7-04",
+        "sku": "ZT411R-U7-MAU",
+        "barcode": "DEVONE-U7-04",
+        "expectedEpc": "4445564F4E452D55372D3034",
+        "templateId": "ZT411R-203-B12-v1",
+        "status": "assigned",
+        "intent": {
+          "barcode": "DEVONE-U7-04",
+          "epc": "4445564F4E452D55372D3034",
+          "zpl": "^XA\r\n^MD4\r\n^RS8,B12,,1,N\r\n^RFW,H,,,A^FD4445564F4E452D55372D3034^FS\r\n^FO131,45^A0N,26,16^FDDEVONE-U7-04^FS\r\n^FO131,82^BY2^BCN,75,N,N,N,N^FDDEVONE-U7-04^FS\r\n^PQ1\r\n^XZ\r\n",
+          "before": {
+            "errors": "0 00000000 00000000",
+            "warnings": "0 00000000 00000000",
+            "lengthDots": 177,
+            "queued": 0,
+            "bufferFull": false,
+            "partialFormat": false,
+            "valid": 21,
+            "void": 4,
+            "position": "B12",
+            "readPower": 19,
+            "writePower": 21,
+            "method": "thermal trans",
+            "speed": 2,
+            "darkness": 20,
+            "relativeDarkness": "0",
+            "rfidStatus": ""
+          }
+        },
+        "confirmation": {
+          "after": {
+            "errors": "0 00000000 00000000",
+            "warnings": "0 00000000 00000000",
+            "lengthDots": 177,
+            "queued": 0,
+            "bufferFull": false,
+            "partialFormat": false,
+            "valid": 22,
+            "void": 4,
+            "position": "B12",
+            "readPower": 19,
+            "writePower": 21,
+            "method": "thermal trans",
+            "speed": 2,
+            "darkness": 20,
+            "relativeDarkness": "40",
+            "rfidStatus": ""
+          },
+          "relativeDarknessRestored": "0"
+        },
+        "readback": {
+          "requestId": "2ca614e2-f502-457e-a2a5-0716ffcaf78b",
+          "deviceId": "TC22R",
+          "decoder": "CODE128",
+          "barcode": "DEVONE-U7-04",
+          "epcs": [
+            "4445564F4E452D55372D3034"
+          ]
+        }
+      },
+      "printerHostLog": [
+        "Nov-30-2026 05:55:56,R,B12,A3,19,00000000,3000",
+        "Nov-30-2026 05:55:56,W,B12,A3,21,00000000,4445564F4E452D55372D3034"
+      ],
+      "scanAcknowledged": true,
+      "operatorConfirmedRemovedAfterPrinterStoppedAndDataStoppedFlashing": true
+    },
+    {
+      "job": {
+        "id": "job-u7-05",
+        "itemId": "ITEM-U7-05",
+        "sku": "ZT411R-U7-MAU",
+        "barcode": "DEVONE-U7-05",
+        "expectedEpc": "4445564F4E452D55372D3035",
+        "templateId": "ZT411R-203-B12-v1",
+        "status": "voided",
+        "intent": {
+          "barcode": "DEVONE-U7-05",
+          "epc": "4445564F4E452D55372D3035",
+          "zpl": "^XA\r\n^MD4\r\n^RS8,B12,,1,N\r\n^RFW,H,,,A^FD4445564F4E452D55372D3035^FS\r\n^FO131,45^A0N,26,16^FDDEVONE-U7-05^FS\r\n^FO131,82^BY2^BCN,75,N,N,N,N^FDDEVONE-U7-05^FS\r\n^PQ1\r\n^XZ\r\n",
+          "before": {
+            "errors": "0 00000000 00000000",
+            "warnings": "0 00000000 00000000",
+            "lengthDots": 177,
+            "queued": 0,
+            "bufferFull": false,
+            "partialFormat": false,
+            "valid": 22,
+            "void": 4,
+            "position": "B12",
+            "readPower": 19,
+            "writePower": 21,
+            "method": "thermal trans",
+            "speed": 2,
+            "darkness": 20,
+            "relativeDarkness": "0",
+            "rfidStatus": ""
+          }
+        },
+        "printError": "Bộ đếm hoặc trạng thái chưa xác nhận một tem. {\"errors\":\"0 00000000 00000000\",\"warnings\":\"0 00000000 00000000\",\"lengthDots\":177,\"queued\":0,\"bufferFull\":false,\"partialFormat\":false,\"valid\":22,\"void\":5,\"position\":\"B12\",\"readPower\":19,\"writePower\":21,\"method\":\"thermal trans\",\"speed\":2,\"darkness\":20,\"relativeDarkness\":\"40\",\"rfidStatus\":\"\"}",
+        "printerAfter": {
+          "errors": "0 00000000 00000000",
+          "warnings": "0 00000000 00000000",
+          "lengthDots": 177,
+          "queued": 0,
+          "bufferFull": false,
+          "partialFormat": false,
+          "valid": 22,
+          "void": 5,
+          "position": "B12",
+          "readPower": 19,
+          "writePower": 21,
+          "method": "thermal trans",
+          "speed": 2,
+          "darkness": 20,
+          "relativeDarkness": "40",
+          "rfidStatus": ""
+        }
+      },
+      "printerHostLog": [
+        "Nov-30-2026 05:57:55,R,B12,A3,19,02000400,N/A",
+        "Nov-30-2026 05:57:55,W,B12,A3,21,02000400,4445564F4E452D55372D3035"
+      ],
+      "printerError": "NO TAG FOUND",
+      "operatorConfirmedLinerStayedInPlaceUntilPrinterStopped": true,
+      "blockedVerification": 409,
+      "blockedReceipt": 422
+    }
+  ],
+  "draftReceipt": {
+    "id": "U7-NHAP-TEM-MAU",
+    "warehouseId": "KHO-A",
+    "status": "draft",
+    "lines": [
+      {
+        "sku": "ZT411R-U7-MAU",
+        "expected": 1,
+        "scanned": 1,
+        "itemIds": [
+          "ITEM-U7-04"
+        ],
+        "missingItems": []
+      }
+    ]
+  },
+  "ledger": {
+    "KHO-A": {
+      "balances": [],
+      "movements": []
+    },
+    "KHO-B": {
+      "balances": [],
+      "movements": []
+    }
+  },
+  "backendRestart": {
+    "restored": true,
+    "assigned": 1,
+    "voided": 1,
+    "draftScanned": 1,
+    "stockMovements": 0,
+    "noPrinterCall": true
+  },
+  "scannerQueueEmpty": true
+}

@@ -1,0 +1,11 @@
+{
+  "origin": "https://htmart-rfid.web.app/api/backend",
+  "tenantId": "ma-khach",
+  "warehouseId": "MA-KHO",
+  "reader": {
+    "transport": "auto",
+    "macAddress": "MAC-in-tren-dau-doc",
+    "port": 5085,
+    "caFile": "fx9600.pem"
+  }
+}

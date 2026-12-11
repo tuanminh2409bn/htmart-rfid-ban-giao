@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "site": "htmart-rfid",
+    "rewrites": [
+      { "source": "**", "run": { "serviceId": "rfid-prod-web", "region": "asia-southeast1" } }
+    ]
+  }
+}

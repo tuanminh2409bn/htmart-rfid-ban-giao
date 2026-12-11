@@ -1,0 +1,249 @@
+{
+  "date": "2026-11-27",
+  "device": "TC22R",
+  "transportType": "ADB reverse USB",
+  "readPowerDbm": 10,
+  "restoredPowerDbm": 27,
+  "bench": {
+    "bench": "d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+    "countId": "kk-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+    "warehouseId": "KHO-A",
+    "label": {
+      "id": "DEVONE-L1-07",
+      "barcode": "DEVONE-L1-07",
+      "epc": "4445564F4E452D4C312D3037",
+      "sku": "LOT-01"
+    },
+    "missing": {
+      "id": "THIEU-U10",
+      "barcode": "THIEU-U10",
+      "epc": "000000000000000000000010",
+      "sku": "LOT-01"
+    },
+    "extra": {
+      "id": "DEVONE-L1-06",
+      "barcode": "DEVONE-L1-06",
+      "epc": "4445564F4E452D4C312D3036",
+      "sku": "LOT-01"
+    },
+    "misplaced": {
+      "id": "DEVONE-L1-09",
+      "barcode": "DEVONE-L1-09",
+      "epc": "4445564F4E452D4C312D3039",
+      "sku": "LOT-01"
+    }
+  },
+  "transport": {
+    "queueFileSha256": "ae8cdafa12cf138159539b7f04306470e101b5a67d605322c43e13aad120dc7a",
+    "queuedAfterProcessRestartSameBytes": true,
+    "offlinePending": true,
+    "transmissions": [
+      {
+        "at": "2026-11-27T05:27:54.094Z",
+        "requestId": "4b9110cb-44d3-474f-9a54-96ce801e45ed",
+        "sha256": "1d444a8867a9f3136cd817fd5b04d66054f647add42b6e70bb3bb1e8f257e6e7",
+        "status": 200,
+        "dropped": true
+      },
+      {
+        "at": "2026-11-27T05:27:57.140Z",
+        "requestId": "4b9110cb-44d3-474f-9a54-96ce801e45ed",
+        "sha256": "1d444a8867a9f3136cd817fd5b04d66054f647add42b6e70bb3bb1e8f257e6e7",
+        "status": 200,
+        "dropped": false
+      }
+    ],
+    "ackOnTc22r": true,
+    "queueEmptyAfterAck": true
+  },
+  "reportBefore": {
+    "id": "kk-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+    "warehouseId": "KHO-A",
+    "status": "open",
+    "expectedCount": 2,
+    "observedCount": 0,
+    "missing": [
+      "DEVONE-L1-07",
+      "THIEU-U10"
+    ],
+    "matched": [],
+    "extra": [],
+    "misplaced": [],
+    "unknown": {
+      "barcodes": [],
+      "epcs": []
+    }
+  },
+  "reportAfterBarcode": {
+    "id": "kk-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+    "warehouseId": "KHO-A",
+    "status": "open",
+    "expectedCount": 2,
+    "observedCount": 1,
+    "missing": [
+      "THIEU-U10"
+    ],
+    "matched": [
+      "DEVONE-L1-07"
+    ],
+    "extra": [],
+    "misplaced": [],
+    "unknown": {
+      "barcodes": [],
+      "epcs": []
+    }
+  },
+  "reportAfterRfid": {
+    "id": "kk-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+    "warehouseId": "KHO-A",
+    "status": "open",
+    "expectedCount": 2,
+    "observedCount": 1,
+    "missing": [
+      "THIEU-U10"
+    ],
+    "matched": [
+      "DEVONE-L1-07"
+    ],
+    "extra": [],
+    "misplaced": [],
+    "unknown": {
+      "barcodes": [],
+      "epcs": []
+    }
+  },
+  "adjustment": {
+    "requestId": "post-u10-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+    "reason": "Điều chỉnh cá thể thiếu trong bài thử U10",
+    "adjustItemIds": [
+      "THIEU-U10"
+    ]
+  },
+  "unauthorized": {
+    "status": 401,
+    "code": "AUTH_REQUIRED"
+  },
+  "approved": {
+    "id": "kk-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+    "warehouseId": "KHO-A",
+    "status": "posted",
+    "expectedCount": 2,
+    "observedCount": 1,
+    "missing": [
+      "THIEU-U10"
+    ],
+    "matched": [
+      "DEVONE-L1-07"
+    ],
+    "extra": [],
+    "misplaced": [],
+    "unknown": {
+      "barcodes": [],
+      "epcs": []
+    },
+    "approval": {
+      "requestId": "post-u10-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+      "reason": "Điều chỉnh cá thể thiếu trong bài thử U10",
+      "actorId": "duyet-u10-thu",
+      "at": "2026-11-27T05:28:31.446Z",
+      "adjustments": [
+        {
+          "itemId": "THIEU-U10",
+          "fromWarehouseId": "KHO-A",
+          "toWarehouseId": null
+        }
+      ]
+    }
+  },
+  "stocksBefore": [
+    {
+      "balances": [
+        {
+          "sku": "LOT-01",
+          "quantity": 2
+        }
+      ],
+      "movements": [
+        {
+          "receiptId": "mau-KHO-A-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+          "sku": "LOT-01",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "balances": [
+        {
+          "sku": "LOT-01",
+          "quantity": 1
+        }
+      ],
+      "movements": [
+        {
+          "receiptId": "mau-KHO-B-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+          "sku": "LOT-01",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "stocksAfter": [
+    {
+      "balances": [
+        {
+          "sku": "LOT-01",
+          "quantity": 1
+        }
+      ],
+      "movements": [
+        {
+          "receiptId": "mau-KHO-A-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+          "sku": "LOT-01",
+          "quantity": 2
+        },
+        {
+          "inventoryCountId": "kk-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+          "itemId": "THIEU-U10",
+          "sku": "LOT-01",
+          "quantity": -1
+        }
+      ]
+    },
+    {
+      "balances": [
+        {
+          "sku": "LOT-01",
+          "quantity": 1
+        }
+      ],
+      "movements": [
+        {
+          "receiptId": "mau-KHO-B-d8a15a94-0cf8-4f6e-ad51-069c612fbda6",
+          "sku": "LOT-01",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "requestId": "0431e60a-19b2-4203-9fc4-067ab163eea0",
+      "barcodes": [
+        "DEVONE-L1-07"
+      ]
+    },
+    {
+      "requestId": "4b9110cb-44d3-474f-9a54-96ce801e45ed",
+      "epcs": [
+        "4445564F4E452D4C312D3037"
+      ]
+    },
+    {
+      "requestId": "4b9110cb-44d3-474f-9a54-96ce801e45ed",
+      "epcs": [
+        "4445564F4E452D4C312D3037"
+      ]
+    }
+  ],
+  "sqliteRestartRestored": true
+}

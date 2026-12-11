@@ -1,0 +1,48 @@
+{
+  "source": "POS-MAU",
+  "storeId": "CUA-HANG-MAU",
+  "freshnessMs": 300000,
+  "at": "2026-12-01T10:04:00+07:00",
+  "catalogLinks": [{ "externalSkuId": "000052", "sku": "00042" }],
+  "saleLinks": [
+    { "localItemId": "P32-A", "orderId": "000301", "lineId": "00001", "posItemId": "000901" },
+    { "localItemId": "P32-B", "orderId": "000301", "lineId": "00001", "posItemId": "000902" },
+    { "localItemId": "P32-C", "orderId": "000302", "lineId": "00001", "posItemId": "000903" }
+  ],
+  "selectedItems": ["P32-A", "P32-B", "P32-C", "P32-D"],
+  "events": [
+    {
+      "kind": "catalog", "source": "POS-MAU", "storeId": "CUA-HANG-MAU",
+      "eventId": "CAT-2", "version": 2, "externalSkuId": "000052", "barcode": "000012", "name": "Hàng mẫu P32"
+    },
+    {
+      "kind": "catalog", "source": "POS-MAU", "storeId": "CUA-HANG-MAU",
+      "eventId": "CAT-1", "version": 1, "externalSkuId": "000052", "barcode": "000012", "name": "Tên cũ"
+    },
+    {
+      "kind": "payment", "source": "POS-MAU", "storeId": "CUA-HANG-MAU",
+      "eventId": "SALE-A-2", "version": 2, "orderId": "000301", "lineId": "00001", "posItemId": "000901",
+      "asOf": "2026-12-01T10:01:00+07:00", "rawStatus": "captured"
+    },
+    {
+      "kind": "payment", "source": "POS-MAU", "storeId": "CUA-HANG-MAU",
+      "eventId": "SALE-B-3", "version": 3, "orderId": "000301", "lineId": "00001", "posItemId": "000902",
+      "asOf": "2026-12-01T10:03:00+07:00", "rawStatus": "refunded"
+    },
+    {
+      "kind": "payment", "source": "POS-MAU", "storeId": "CUA-HANG-MAU",
+      "eventId": "SALE-B-2", "version": 2, "orderId": "000301", "lineId": "00001", "posItemId": "000902",
+      "asOf": "2026-12-01T10:01:10+07:00", "rawStatus": "captured"
+    },
+    {
+      "kind": "payment", "source": "POS-MAU", "storeId": "CUA-HANG-MAU",
+      "eventId": "SALE-C-1", "version": 1, "orderId": "000302", "lineId": "00001", "posItemId": "000903",
+      "asOf": "2026-12-01T10:01:20+07:00", "rawStatus": "pending"
+    },
+    {
+      "kind": "payment", "source": "POS-MAU", "storeId": "CUA-HANG-MAU",
+      "eventId": "SALE-A-2", "version": 2, "orderId": "000301", "lineId": "00001", "posItemId": "000901",
+      "asOf": "2026-12-01T10:01:00+07:00", "rawStatus": "captured"
+    }
+  ]
+}

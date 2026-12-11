@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Surfaces & Neutrals (DESIGN.md) -->
+    <color name="bg_canvas">#F4F5F7</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_subtle">#F8F9FB</color>
+    <color name="bg_hover">#EEF1F5</color>
+
+    <!-- Typography Ink (High Contrast on Light Surfaces) -->
+    <color name="text_primary">#16202E</color>
+    <color name="text_secondary">#4B586B</color>
+    <color name="text_muted">#5D6B7E</color>
+    <color name="text_on_accent">#FFFFFF</color>
+
+    <!-- Hairlines & Borders -->
+    <color name="border_hairline">#DDE2E9</color>
+    <color name="border_strong">#BFC8D4</color>
+
+    <!-- Primary Operational Accent — HTMart Blue -->
+    <color name="accent_primary">#2454D8</color>
+    <color name="accent_primary_hover">#1D45B8</color>
+    <color name="accent_primary_active">#173899</color>
+    <color name="accent_disabled">#8EA8EB</color>
+    <color name="accent_soft">#EEF3FE</color>
+    <color name="accent_border">#C5D6FC</color>
+    <color name="accent_text">#1C44B5</color>
+
+    <!-- Context / Warehouse & Receipt Info -->
+    <color name="info_text">#1D4ED8</color>
+    <color name="info_bg">#EFF6FF</color>
+    <color name="info_border">#BFDBFE</color>
+
+    <!-- Semantic Status Colors (Paired with Icon + Vietnamese Text) -->
+    <color name="success_text">#146C43</color>
+    <color name="success_bg">#ECFDF3</color>
+    <color name="success_border">#A6E9C3</color>
+
+    <color name="warning_text">#944B06</color>
+    <color name="warning_bg">#FFFBEB</color>
+    <color name="warning_border">#F8D47B</color>
+
+    <color name="danger_text">#B42318</color>
+    <color name="danger_bg">#FEF3F2</color>
+    <color name="danger_border">#FAC5C0</color>
+</resources>

@@ -1,0 +1,155 @@
+{
+  "captured_on": "2026-11-26",
+  "reader": "Zebra FX9600",
+  "firmware": "3.32.37.0",
+  "expected_epcs": "zt411-lot-01.tsv",
+  "report_format": "LLRP RO_ACCESS_REPORT message bodies as hex, without message header",
+  "record_scope": "records match the current ro_spec_id; raw_reports can include late records from another ROSpec",
+  "captures": [
+    {
+      "ro_spec_id": 390833,
+      "power_dbm": 18,
+      "antenna": 1,
+      "duration_ms": 6000,
+      "unique": 8,
+      "total_reads": 1415,
+      "matched": 8,
+      "missing": [
+        "4445564F4E452D4C312D3038",
+        "4445564F4E452D4C312D3039"
+      ],
+      "unexpected": [],
+      "other_spec_reports": {
+        "187494": 2
+      },
+      "records": [
+        {
+          "epc": "4445564F4E452D4C312D3035",
+          "port": 1,
+          "rssi": -50,
+          "tag_seen_count": 181
+        },
+        {
+          "epc": "4445564F4E452D4C312D3036",
+          "port": 1,
+          "rssi": -49,
+          "tag_seen_count": 178
+        },
+        {
+          "epc": "4445564F4E452D4C312D3037",
+          "port": 1,
+          "rssi": -44,
+          "tag_seen_count": 179
+        },
+        {
+          "epc": "4445564F4E452D4C312D3031",
+          "port": 1,
+          "rssi": -46,
+          "tag_seen_count": 180
+        },
+        {
+          "epc": "4445564F4E452D4C312D3033",
+          "port": 1,
+          "rssi": -49,
+          "tag_seen_count": 163
+        },
+        {
+          "epc": "4445564F4E452D4C312D3130",
+          "port": 1,
+          "rssi": -58,
+          "tag_seen_count": 177
+        },
+        {
+          "epc": "4445564F4E452D4C312D3034",
+          "port": 1,
+          "rssi": -51,
+          "tag_seen_count": 178
+        },
+        {
+          "epc": "4445564F4E452D4C312D3032",
+          "port": 1,
+          "rssi": -46,
+          "tag_seen_count": 179
+        }
+      ],
+      "raw_reports": [
+        "00f0001e8d4445564f4e452d4c312d3032890002dc6681000186cf88006000f0001e8d4445564f4e452d4c312d3035890005f6b181000186ce8800b500f0001e8d4445564f4e452d4c312d3036890005f6b181000186cf8800b200f0001e8d4445564f4e452d4c312d3037890005f6b181000186d48800b300f0001e8d4445564f4e452d4c312d3031890005f6b181000186d28800b400f0001e8d4445564f4e452d4c312d3033890005f6b181000186cf8800a300f0001e8d4445564f4e452d4c312d3038890002dc6681000186c788005000f0001e8d4445564f4e452d4c312d3130890005f6b181000186c68800b100f0001e8d4445564f4e452d4c312d3034890005f6b181000186cd8800b200f0001e8d4445564f4e452d4c312d3032890005f6b181000186d28800b3"
+      ]
+    },
+    {
+      "ro_spec_id": 35530,
+      "power_dbm": 18,
+      "antenna": 1,
+      "duration_ms": 6000,
+      "unique": 9,
+      "total_reads": 1503,
+      "matched": 9,
+      "missing": [
+        "4445564F4E452D4C312D3037"
+      ],
+      "unexpected": [],
+      "other_spec_reports": {
+        "390833": 1
+      },
+      "records": [
+        {
+          "epc": "4445564F4E452D4C312D3032",
+          "port": 1,
+          "rssi": -58,
+          "tag_seen_count": 246
+        },
+        {
+          "epc": "4445564F4E452D4C312D3038",
+          "port": 1,
+          "rssi": -50,
+          "tag_seen_count": 205
+        },
+        {
+          "epc": "4445564F4E452D4C312D3033",
+          "port": 1,
+          "rssi": -55,
+          "tag_seen_count": 148
+        },
+        {
+          "epc": "4445564F4E452D4C312D3035",
+          "port": 1,
+          "rssi": -55,
+          "tag_seen_count": 75
+        },
+        {
+          "epc": "4445564F4E452D4C312D3034",
+          "port": 1,
+          "rssi": -55,
+          "tag_seen_count": 82
+        },
+        {
+          "epc": "4445564F4E452D4C312D3039",
+          "port": 1,
+          "rssi": -50,
+          "tag_seen_count": 269
+        },
+        {
+          "epc": "4445564F4E452D4C312D3130",
+          "port": 1,
+          "rssi": -53,
+          "tag_seen_count": 209
+        },
+        {
+          "epc": "4445564F4E452D4C312D3036",
+          "port": 1,
+          "rssi": -64,
+          "tag_seen_count": 20
+        },
+        {
+          "epc": "4445564F4E452D4C312D3031",
+          "port": 1,
+          "rssi": -49,
+          "tag_seen_count": 249
+        }
+      ],
+      "raw_reports": [
+        "00f0001e8d4445564f4e452d4c312d3038890005f6b181000186c68800a800f0001e8d4445564f4e452d4c312d30328900008aca81000186c68800f600f0001e8d4445564f4e452d4c312d30388900008aca81000186ce8800cd00f0001e8d4445564f4e452d4c312d30338900008aca81000186c988009400f0001e8d4445564f4e452d4c312d30358900008aca81000186c988004b00f0001e8d4445564f4e452d4c312d30348900008aca81000186c988005200f0001e8d4445564f4e452d4c312d30398900008aca81000186ce88010d00f0001e8d4445564f4e452d4c312d31308900008aca81000186cb8800d100f0001e8d4445564f4e452d4c312d30368900008aca81000186c088001400f0001e8d4445564f4e452d4c312d30318900008aca81000186cf8800f9"
+      ]
+    }
+  ]
+}

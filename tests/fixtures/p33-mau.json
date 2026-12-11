@@ -1,0 +1,37 @@
+{
+  "point": {
+    "pointId": "CUA-THU", "readerId": "DAU-DOC-MAU", "zoneId": "VUNG-CUA", "warehouseId": "KHO-A", "repeatWindowMs": 5000
+  },
+  "sku": { "sku": "00042", "barcodes": ["000012"] },
+  "receiptId": "PN-P33-MAU",
+  "items": [
+    { "id": "P32-A", "sku": "00042", "barcode": "000101", "epc": "0000000000000000000000A1" },
+    { "id": "P32-B", "sku": "00042", "barcode": "000102", "epc": "0000000000000000000000A2" },
+    { "id": "P32-C", "sku": "00042", "barcode": "000103", "epc": "0000000000000000000000A3" },
+    { "id": "P32-D", "sku": "00042", "barcode": "000104", "epc": "0000000000000000000000A4" }
+  ],
+  "pendingTag": { "id": "P33-CHO", "sku": "00042", "barcode": "000105", "epc": "0000000000000000000000EE" },
+  "steps": [
+    { "posEventId": "SALE-A-2" },
+    { "read": { "eventId": "A-RA-1", "epc": "0000000000000000000000A1", "at": "2026-12-01T03:02:00.000Z" } },
+    { "posEventId": "SALE-B-3" },
+    { "read": { "eventId": "B-RA-1", "epc": "0000000000000000000000A2", "at": "2026-12-01T03:04:00.000Z" } },
+    { "read": { "eventId": "B-LAP", "epc": "0000000000000000000000A2", "at": "2026-12-01T03:04:01.000Z" } },
+    { "read": { "eventId": "B-VAO", "epc": "0000000000000000000000A2", "at": "2026-12-01T03:04:02.000Z", "direction": "entry" } },
+    { "read": { "eventId": "B-NGOAI", "epc": "0000000000000000000000A2", "at": "2026-12-01T03:04:03.000Z", "zoneId": "VUNG-NGOAI" } },
+    { "posEventId": "SALE-B-2" },
+    { "read": { "eventId": "B-RA-2", "epc": "0000000000000000000000A2", "at": "2026-12-01T03:04:04.000Z" } },
+    {
+      "acknowledge": {
+        "readEventId": "B-RA-1", "requestId": "XL-MAU-1", "actorId": "NV-MAU",
+        "at": "2026-12-01T03:04:05.000Z", "note": "Đã đối chiếu món hoàn tại quầy mẫu"
+      }
+    },
+    { "posEventId": "SALE-C-1" },
+    { "read": { "eventId": "C-RA-1", "epc": "0000000000000000000000A3", "at": "2026-12-01T03:04:10.000Z" } },
+    { "read": { "eventId": "TEM-LA", "epc": "0000000000000000000000FF", "at": "2026-12-01T03:04:11.000Z" } },
+    { "read": { "eventId": "TEM-CHO", "epc": "0000000000000000000000EE", "at": "2026-12-01T03:04:12.000Z", "direction": "unknown" } },
+    { "read": { "eventId": "D-RA-1", "epc": "0000000000000000000000A4", "at": "2026-12-01T03:04:13.000Z" } },
+    { "read": { "eventId": "A-RA-2", "epc": "0000000000000000000000A1", "at": "2026-12-01T03:06:00.001Z" } }
+  ]
+}

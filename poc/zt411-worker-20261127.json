@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-27",
+  "printer": "ZT411R 203 dpi USB",
+  "attempts": [
+    {
+      "jobId": "job-zt411-worker-01",
+      "barcode": "DEVONE-W1-01",
+      "expectedEpc": "4445564F4E452D57312D3031",
+      "zpl": "^XA\r\n^MD4\r\n^RS8,B12,,1,N\r\n^RFW,H,,,A^FD4445564F4E452D57312D3031^FS\r\n^FO131,45^A0N,26,16^FDDEVONE-W1-01^FS\r\n^FO131,82^BY2^BCN,75,N,N,N,N^FDDEVONE-W1-01^FS\r\n^PQ1\r\n^XZ\r\n",
+      "status": "needs_check",
+      "printerBefore": {
+        "errors": "0 00000000 00000000",
+        "warnings": "0 00000000 00000000",
+        "lengthDots": 177,
+        "queued": 0,
+        "bufferFull": false,
+        "partialFormat": false,
+        "valid": 13,
+        "void": 0,
+        "position": "B12",
+        "readPower": 19,
+        "writePower": 21,
+        "method": "thermal trans",
+        "speed": 2,
+        "darkness": 20,
+        "relativeDarkness": "0",
+        "rfidStatus": ""
+      },
+      "printerAfter": {
+        "errors": "0 00000000 00000000",
+        "warnings": "0 00000000 00000000",
+        "lengthDots": 177,
+        "queued": 0,
+        "bufferFull": false,
+        "partialFormat": false,
+        "valid": 13,
+        "void": 1,
+        "position": "B12",
+        "readPower": 19,
+        "writePower": 21,
+        "method": "thermal trans",
+        "speed": 2,
+        "darkness": 20,
+        "relativeDarkness": "40",
+        "rfidStatus": ""
+      },
+      "duplicateReturnedSameJob": true,
+      "restartRestoredJob": true,
+      "receiptCreation": {
+        "status": 422,
+        "code": "UNKNOWN_ITEM"
+      },
+      "stock": {
+        "balances": [],
+        "movements": []
+      }
+    },
+    {
+      "jobId": "job-zt411-worker-02",
+      "barcode": "DEVONE-W1-02",
+      "expectedEpc": "4445564F4E452D57312D3032",
+      "zpl": "^XA\r\n^MD4\r\n^RS8,B12,,1,N\r\n^RFW,H,,,A^FD4445564F4E452D57312D3032^FS\r\n^FO131,45^A0N,26,16^FDDEVONE-W1-02^FS\r\n^FO131,82^BY2^BCN,75,N,N,N,N^FDDEVONE-W1-02^FS\r\n^PQ1\r\n^XZ\r\n",
+      "statusAfterPrint": "awaiting_readback",
+      "printerBefore": {
+        "errors": "0 00000000 00000000",
+        "warnings": "0 00000000 00000000",
+        "lengthDots": 177,
+        "queued": 0,
+        "bufferFull": false,
+        "partialFormat": false,
+        "valid": 13,
+        "void": 1,
+        "position": "B12",
+        "readPower": 19,
+        "writePower": 21,
+        "method": "thermal trans",
+        "speed": 2,
+        "darkness": 20,
+        "relativeDarkness": "0",
+        "rfidStatus": ""
+      },
+      "printerAfter": {
+        "errors": "0 00000000 00000000",
+        "warnings": "0 00000000 00000000",
+        "lengthDots": 177,
+        "queued": 0,
+        "bufferFull": false,
+        "partialFormat": false,
+        "valid": 14,
+        "void": 1,
+        "position": "B12",
+        "readPower": 19,
+        "writePower": 21,
+        "method": "thermal trans",
+        "speed": 2,
+        "darkness": 20,
+        "relativeDarkness": "40",
+        "rfidStatus": ""
+      },
+      "finalPrinter": {
+        "errors": "0 00000000 00000000",
+        "warnings": "0 00000000 00000000",
+        "lengthDots": 177,
+        "queued": 0,
+        "bufferFull": false,
+        "partialFormat": false,
+        "valid": 14,
+        "void": 1,
+        "position": "B12",
+        "readPower": 19,
+        "writePower": 21,
+        "method": "thermal trans",
+        "speed": 2,
+        "darkness": 20,
+        "relativeDarkness": "0",
+        "rfidStatus": ""
+      },
+      "duplicateReturnedSameJob": true,
+      "receiptBeforeReadback": {
+        "status": 422,
+        "code": "UNKNOWN_ITEM"
+      },
+      "statusAfterReadback": "assigned",
+      "readback": {
+        "requestId": "415b0144-cce6-4232-9f92-9fdd407b0f2c",
+        "deviceId": "TC22R",
+        "decoder": "CODE128",
+        "barcode": "DEVONE-W1-02",
+        "epcs": [
+          "4445564F4E452D57312D3032"
+        ]
+      },
+      "readPowerDbm": 10,
+      "restoredPowerDbm": 27,
+      "androidAck": true,
+      "androidQueueEmpty": true,
+      "restartRestoredJob": true,
+      "duplicateReadbackReturnedSameJob": true,
+      "receipt": {
+        "id": "pn-worker-02",
+        "warehouseId": "KHO-A",
+        "status": "draft",
+        "lines": [
+          {
+            "sku": "ZT411R-WORKER",
+            "expected": 1,
+            "scanned": 1,
+            "itemIds": [
+              "DEVONE-W1-02"
+            ],
+            "missingItems": []
+          }
+        ]
+      },
+      "stock": {
+        "balances": [],
+        "movements": []
+      }
+    }
+  ]
+}

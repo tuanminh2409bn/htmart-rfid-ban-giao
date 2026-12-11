@@ -1,0 +1,7 @@
+{
+  "url": "https://htmart-rfid.web.app/api/backend",
+  "warehouseId": "KHO-HTMART",
+  "printerId": "99J260602708",
+  "transport": { "type": "usb" },
+  "token": "DIEN_TOKEN_CONNECTOR_DUOC_CAP_RIENG"
+}

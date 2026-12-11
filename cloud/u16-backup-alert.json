@@ -1,0 +1,21 @@
+{
+  "displayName": "HTMart RFID production · Cloud SQL automated backup failed",
+  "documentation": {
+    "content": "Cloud SQL báo bản sao lưu tự động của `rfid-prod-db` thất bại sau khung sao lưu. Mở [Cloud SQL Backups](https://console.cloud.google.com/sql/instances/rfid-prod-db/backups?project=htmart-rfid) và kiểm nguyên nhân trong System Event audit log. Đối chiếu tuổi bản sao gần nhất với mục tiêu 24 giờ. Sau khi xử lý nguyên nhân, kiểm bản sao mới ở trạng thái `SUCCESSFUL`.",
+    "mimeType": "text/markdown"
+  },
+  "conditions": [
+    {
+      "displayName": "rfid-prod-db · STATUS_FAILED",
+      "conditionMatchedLog": {
+        "filter": "log_id(\"cloudaudit.googleapis.com/system_event\")\nresource.type=\"cloudsql_database\"\nresource.labels.database_id=\"htmart-rfid:rfid-prod-db\"\nprotoPayload.serviceName=\"cloudsql.googleapis.com\"\nprotoPayload.methodName=\"cloudsql.instances.automatedBackup\"\nprotoPayload.metadata.windowStatus=\"STATUS_FAILED\""
+      }
+    }
+  ],
+  "combiner": "OR",
+  "alertStrategy": {
+    "notificationRateLimit": { "period": "300s" },
+    "autoClose": "86400s"
+  },
+  "enabled": true
+}

@@ -1,0 +1,5 @@
+type,sku,barcode,itemId,epc,quantity,name,unit,group
+sku,00042,000420,,,,"Thùng, mẫu ""A""",thùng,THU
+barcode,00042,000421,,,,,,
+opening,00042,,,,3,,,
+barcode,00042,000421,,,,,,

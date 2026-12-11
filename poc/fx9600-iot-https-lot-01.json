@@ -1,0 +1,260 @@
+{
+  "reader": "FX96008358E5",
+  "runId": "lot-01-fx9600-https-20261127",
+  "sessionId": "c2544a5428b61d48cfea5dec552c4fd65313f0676a9512332cf3e8485b1c2af8",
+  "readouts": [
+    "Cấu hình khởi động của Simple, gói không có trường anten.",
+    "Simple, Low Interference, ANT 1, 18 dBm."
+  ],
+  "batches": [
+    {
+      "at": "2026-11-27T03:15:49.963Z",
+      "remoteAddress": "169.254.88.229",
+      "tls": "TLSv1.3",
+      "payload": [
+        {
+          "data": {
+            "eventNum": 0,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3130"
+          },
+          "timestamp": "2026-11-27T03:15:50.644+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "eventNum": 1,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3035"
+          },
+          "timestamp": "2026-11-27T03:15:50.659+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "eventNum": 2,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3037"
+          },
+          "timestamp": "2026-11-27T03:15:50.661+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "eventNum": 3,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3036"
+          },
+          "timestamp": "2026-11-27T03:15:50.663+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "eventNum": 4,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3039"
+          },
+          "timestamp": "2026-11-27T03:15:50.665+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "eventNum": 5,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3034"
+          },
+          "timestamp": "2026-11-27T03:15:50.667+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "eventNum": 6,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3038"
+          },
+          "timestamp": "2026-11-27T03:15:50.669+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "eventNum": 7,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3033"
+          },
+          "timestamp": "2026-11-27T03:15:50.671+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "eventNum": 8,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3032"
+          },
+          "timestamp": "2026-11-27T03:15:50.677+0000",
+          "type": "SIMPLE"
+        }
+      ],
+      "requestIds": [
+        "41840b14b62b44cccf61b5e1892d8dbad37e51916899ff714003dc941cee3b4e",
+        "63611ccb489ba886bcf171c3956cb62b6f1d94a094acc8ff5393430579da1f9e",
+        "8609c3d23aefbcae50787eaca1743cf56945ce4b70394674190d671bd04ab650",
+        "2a6c313e50c51fb783bc3854bbd850ffcc2af39c324a4311bcb1f0a127e5d7ad",
+        "3c040cff38c444c66916282cdc66f0c6b20565da2996f1df2f61c7d9ab05cd1b",
+        "05e9e2171c5da04ae2f0bc20fb5c226569005a196d4abcbe0d1007c0195f2c77",
+        "f45f762116ec4ff46ff00b960edc434e1d5baf0d359992b1d7bf6c731f7ec82c",
+        "8ec81684700afcf7e627432f5360250adf37f9f108d49cf107f90af57c43f08c",
+        "a7abad079d810280832b1e7f6d142ba432362962071fa67d01711fcfca2301a5"
+      ],
+      "comparison": {
+        "matched": 9,
+        "missing": [
+          "4445564F4E452D4C312D3031"
+        ],
+        "unexpected": []
+      }
+    },
+    {
+      "at": "2026-11-27T03:17:18.316Z",
+      "remoteAddress": "169.254.88.229",
+      "tls": "TLSv1.3",
+      "payload": [
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 9,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3031",
+            "peakRssi": -34
+          },
+          "timestamp": "2026-11-27T03:17:21.218+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 10,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3034",
+            "peakRssi": -41
+          },
+          "timestamp": "2026-11-27T03:17:21.221+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 11,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3032",
+            "peakRssi": -44
+          },
+          "timestamp": "2026-11-27T03:17:21.227+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 12,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3036",
+            "peakRssi": -42
+          },
+          "timestamp": "2026-11-27T03:17:21.242+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 13,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3033",
+            "peakRssi": -45
+          },
+          "timestamp": "2026-11-27T03:17:21.246+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 14,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3130",
+            "peakRssi": -47
+          },
+          "timestamp": "2026-11-27T03:17:21.250+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 15,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3039",
+            "peakRssi": -47
+          },
+          "timestamp": "2026-11-27T03:17:21.254+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 16,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3037",
+            "peakRssi": -50
+          },
+          "timestamp": "2026-11-27T03:17:21.258+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 17,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3038",
+            "peakRssi": -51
+          },
+          "timestamp": "2026-11-27T03:17:21.261+0000",
+          "type": "SIMPLE"
+        },
+        {
+          "data": {
+            "antenna": 1,
+            "eventNum": 18,
+            "format": "epc",
+            "idHex": "4445564f4e452d4c312d3035",
+            "peakRssi": -63
+          },
+          "timestamp": "2026-11-27T03:17:21.265+0000",
+          "type": "SIMPLE"
+        }
+      ],
+      "requestIds": [
+        "294e97d7f0345cca7ef300271c4a466d930875381876a8f9af8dfb6b5fd2b2c9",
+        "eba6686aab50f60fb889f62accc74f7eaf53d318e05deb4141f17814a8f1e93a",
+        "fc9a2649fc68f2024931d24de4864269e136bbafc533b8b415da32d1578d6219",
+        "9f7edc2c74704ff280ecb307ff116c5044f06bb4a82243af820a2bcb64f6b7c1",
+        "36dfcdec35ba5416068aeba849e6fe94165f96712f0573307f054dd29ffdc4ca",
+        "9da43ecedcb8729d3ae4adcb9f50093b9e9e82050a5f82851802be28a2f6aa65",
+        "e599a518dfb029deb62aace7811b1afb7a1d2858a8f03396710f7f289d878227",
+        "5f8d75c6a86607f669164a2de710445f52cbf5d5c231265753880e29a4e76273",
+        "1bd66703993927b5760ce16c6620adc623a3cc9b1528f27ba38de5fd3b2dd7a5",
+        "4c5583f870c2c9ad5c4aeadc3d6208b814809367a1c690c56ae1039690945dcf"
+      ],
+      "comparison": {
+        "matched": 10,
+        "missing": [],
+        "unexpected": []
+      }
+    }
+  ],
+  "backend": {
+    "soLuotDoc": 19,
+    "soEpcKhop": 10,
+    "soLuotLap": 9,
+    "thieu": [],
+    "ngoaiMau": []
+  },
+  "replayedObservations": 10,
+  "replayKeptComparison": true
+}

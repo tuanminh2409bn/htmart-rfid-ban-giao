@@ -1,0 +1,4 @@
+type,sku,barcode,itemId,epc,quantity,name,unit,group
+sku,AO-THUN,000000001101,,,,Áo thun trắng M,cái,AO
+sku,AO-POLO,000000001102,,,,Áo polo đen M,cái,AO
+sku,AO-SOMI,000000001103,,,,Áo sơ mi xanh M,cái,AO

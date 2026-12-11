@@ -1,0 +1,129 @@
+{
+  "catalog": {
+    "source": "POS-MAU",
+    "storeId": "CUA-HANG-MAU",
+    "externalSkuId": "000052",
+    "version": 1,
+    "barcode": "000012",
+    "name": "Hàng mẫu P03"
+  },
+  "catalogLink": { "source": "POS-MAU", "storeId": "CUA-HANG-MAU", "externalSkuId": "000052", "sku": "00042" },
+  "sku": { "sku": "00042", "barcodes": ["000012"] },
+  "item": { "id": "CA-THE-P03", "sku": "00042", "barcode": "000101", "epc": "0000000000000000000000A1" },
+  "receipt": {
+    "id": "PN-P03-MAU",
+    "warehouseId": "KHO-A",
+    "lines": [{ "sku": "00042", "quantity": 1, "itemIds": ["CA-THE-P03"] }]
+  },
+  "payment": {
+    "binding": {
+      "localItemId": "CA-THE-P03",
+      "saleLine": {
+        "source": "POS-MAU", "storeId": "CUA-HANG-MAU",
+        "orderId": "000301", "lineId": "00001", "posItemId": "000901"
+      }
+    },
+    "freshnessMs": 300000,
+    "events": {
+      "pending": { "eventId": "MAU-E01", "version": 1, "asOf": "2026-12-01T10:00:00+07:00", "rawStatus": "pending" },
+      "captured": { "eventId": "MAU-E02", "version": 2, "asOf": "2026-12-01T10:01:00+07:00", "rawStatus": "captured" },
+      "voided": { "eventId": "MAU-E03", "version": 3, "asOf": "2026-12-01T10:02:00+07:00", "rawStatus": "voided" },
+      "refunded": { "eventId": "MAU-E04", "version": 3, "asOf": "2026-12-01T10:02:00+07:00", "rawStatus": "refunded" },
+      "partialRefund": { "eventId": "MAU-E05", "version": 3, "asOf": "2026-12-01T10:02:00+07:00", "rawStatus": "partial_refund" },
+      "unknownStatus": { "eventId": "MAU-E06", "version": 3, "asOf": "2026-12-01T10:02:00+07:00", "rawStatus": "unsupported" },
+      "changedEvent": { "eventId": "MAU-E02", "version": 2, "asOf": "2026-12-01T10:01:00+07:00", "rawStatus": "pending" },
+      "sameVersion": { "eventId": "MAU-E07", "version": 2, "asOf": "2026-12-01T10:01:30+07:00", "rawStatus": "pending" },
+      "confirmedAgain": { "eventId": "MAU-E08", "version": 3, "asOf": "2026-12-01T10:02:00+07:00", "rawStatus": "captured" },
+      "otherItem": {
+        "eventId": "MAU-E09", "version": 2, "asOf": "2026-12-01T10:01:00+07:00", "rawStatus": "captured",
+        "saleLineOverrides": { "posItemId": "000902" }
+      },
+      "otherStore": {
+        "eventId": "MAU-E10", "version": 2, "asOf": "2026-12-01T10:01:00+07:00", "rawStatus": "captured",
+        "saleLineOverrides": { "storeId": "CUA-HANG-KHAC" }
+      }
+    },
+    "cases": [
+      {
+        "name": "unpaid khi POS còn chờ",
+        "events": ["pending"], "at": "2026-12-01T10:00:00+07:00",
+        "expected": { "outcomes": ["applied"], "status": "unpaid", "reason": "pending", "version": 1 }
+      },
+      {
+        "name": "paid khi POS xác nhận, còn hạn tại đúng mốc 5 phút",
+        "events": ["pending", "captured"], "at": "2026-12-01T10:06:00+07:00",
+        "expected": { "outcomes": ["applied", "applied"], "status": "paid", "reason": "captured", "version": 2 }
+      },
+      {
+        "name": "unknown khi thiếu sự kiện",
+        "events": [], "at": "2026-12-01T10:01:00+07:00",
+        "expected": { "outcomes": [], "status": "unknown", "reason": "missing", "version": null }
+      },
+      {
+        "name": "unknown khi chưa liên kết món với dòng bán",
+        "linked": false, "events": ["captured"], "at": "2026-12-01T10:01:00+07:00",
+        "expected": { "outcomes": ["applied"], "status": "unknown", "reason": "unlinked", "version": null }
+      },
+      {
+        "name": "paid của món khác trên cùng dòng bán không áp cho cá thể mẫu",
+        "events": ["pending", "otherItem"], "at": "2026-12-01T10:01:00+07:00",
+        "expected": { "outcomes": ["applied", "applied"], "status": "unpaid", "reason": "pending", "version": 1 }
+      },
+      {
+        "name": "unknown khi sự kiện đến từ cửa hàng khác",
+        "events": ["otherStore"], "at": "2026-12-01T10:01:00+07:00",
+        "expected": { "outcomes": ["wrongScope"], "status": "unknown", "reason": "missing", "version": null }
+      },
+      {
+        "name": "gửi lại cùng sự kiện sau hạn không gia hạn paid",
+        "events": ["captured", "captured"], "at": "2026-12-01T10:06:01+07:00",
+        "expected": { "outcomes": ["applied", "duplicate"], "status": "unknown", "reason": "stale", "version": 2 }
+      },
+      {
+        "name": "unpaid đến trễ giữ nguyên paid",
+        "events": ["captured", "pending"], "at": "2026-12-01T10:03:00+07:00",
+        "expected": { "outcomes": ["applied", "older"], "status": "paid", "reason": "captured", "version": 2 }
+      },
+      {
+        "name": "paid đến trễ sau hủy giữ yêu cầu đối soát",
+        "events": ["voided", "captured"], "at": "2026-12-01T10:03:00+07:00",
+        "expected": { "outcomes": ["applied", "older"], "status": "unknown", "reason": "voided", "version": 3 }
+      },
+      {
+        "name": "hoàn toàn phần sau paid cần đối soát",
+        "events": ["captured", "refunded"], "at": "2026-12-01T10:03:00+07:00",
+        "expected": { "outcomes": ["applied", "applied"], "status": "unknown", "reason": "refunded", "version": 3 }
+      },
+      {
+        "name": "hoàn một phần sau paid giữ lý do riêng",
+        "events": ["captured", "partialRefund"], "at": "2026-12-01T10:03:00+07:00",
+        "expected": { "outcomes": ["applied", "applied"], "status": "unknown", "reason": "partial_refund", "version": 3 }
+      },
+      {
+        "name": "cùng mã sự kiện với nội dung khác cần đối soát",
+        "events": ["captured", "changedEvent", "captured"], "at": "2026-12-01T10:03:00+07:00",
+        "expected": { "outcomes": ["applied", "conflict", "duplicate"], "status": "unknown", "reason": "conflict", "version": 2 }
+      },
+      {
+        "name": "hai sự kiện cùng phiên bản cần đối soát",
+        "events": ["captured", "sameVersion"], "at": "2026-12-01T10:03:00+07:00",
+        "expected": { "outcomes": ["applied", "conflict"], "status": "unknown", "reason": "conflict", "version": 2 }
+      },
+      {
+        "name": "ảnh chụp mới hơn xác nhận lại sau xung đột",
+        "events": ["captured", "sameVersion", "confirmedAgain"], "at": "2026-12-01T10:03:00+07:00",
+        "expected": { "outcomes": ["applied", "conflict", "applied"], "status": "paid", "reason": "captured", "version": 3 }
+      },
+      {
+        "name": "unknown khi POS trả trạng thái ngoài bảng ánh xạ",
+        "events": ["captured", "unknownStatus"], "at": "2026-12-01T10:03:00+07:00",
+        "expected": { "outcomes": ["applied", "applied"], "status": "unknown", "reason": "unsupported", "version": 3 }
+      },
+      {
+        "name": "unknown khi mốc xác nhận nằm ở tương lai",
+        "events": ["captured"], "at": "2026-12-01T10:00:59+07:00",
+        "expected": { "outcomes": ["applied"], "status": "unknown", "reason": "future", "version": 2 }
+      }
+    ]
+  }
+}
